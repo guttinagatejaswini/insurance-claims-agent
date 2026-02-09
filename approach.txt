@@ -1,0 +1,13 @@
+Approach
+
+The goal of this assessment is to build a lightweight agent that processes FNOL (First Notice of Loss) insurance documents and routes claims based on predefined business rules.
+
+The solution follows a simple rule-based approach:
+
+1. Read FNOL documents in text format (PDFs can be converted to text).
+2. Extract required claim fields such as policy details, incident information, asset details, and mandatory fields using keyword-based parsing.
+3. Validate mandatory fields and identify any missing information.
+4. Apply routing rules in a priority order to determine the correct workflow for the claim.
+5. Generate a structured JSON output containing extracted fields, missing fields, routing decision, and reasoning.
+
+This approach avoids over-engineering and focuses on clarity, accuracy, and explainability, which are critical for insurance claim processing systems.

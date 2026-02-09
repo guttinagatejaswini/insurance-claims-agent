@@ -1,0 +1,20 @@
+Policy Number: POL1002
+Policyholder Name:Rajesh
+Effective Dates: 01-01-2026 to 31-12-2026
+
+Incident Date: 12-02-2026
+Incident Time: 10:30 AM
+Incident Location: Hyderabad
+Description: Rear bumper damaged due to a minor road accident.
+
+Claimant: Rajesh
+Third Parties: None
+Contact Details: 9876543210
+
+Asset Type: Car
+Asset ID: TS09AB1234
+Estimated Damage: 18000
+
+Claim Type: Vehicle Damage
+Attachments: Vehicle photos uploaded
+Initial Estimate: 18000
